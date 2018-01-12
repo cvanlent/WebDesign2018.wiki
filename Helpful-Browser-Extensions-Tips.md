@@ -1,0 +1,1 @@
+This site is for helpful browser extensions and or tips.
