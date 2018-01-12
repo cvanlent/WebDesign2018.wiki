@@ -6,6 +6,8 @@
 The code is in Sass, but if you click on the "view compiled" button you will see the CSS.
 2. [CSS Diner - Learn how to create selectors](https://flukeout.github.io/)
 You will learn how to create advanced selectors in a GUI type format.
+3. [10 of the Best CSS3 Code Generators](https://www.sitepoint.com/10-best-css3-code-generators/)
+At some point it is better to use a code generator to keep you from spending too much time on the slight details, e.g getting _**just**_ the right curve to a border...
 
 
 
