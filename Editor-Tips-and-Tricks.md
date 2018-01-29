@@ -1,1 +1,1 @@
-This area is for helpful tips and tricks for using the Editors
+This area is for helpful tips and tricks for using the Editors.
