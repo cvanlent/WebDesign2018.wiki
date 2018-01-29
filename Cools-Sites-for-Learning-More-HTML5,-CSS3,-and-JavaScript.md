@@ -1,5 +1,6 @@
 ## Links for HTML
-
+1. [https://www.toptal.com/designers/htmlarrows/](https://www.toptal.com/designers/htmlarrows/)
+HTML Symbols, Entities, and ASCII character codes
 
 ## Links for CSS
 1. [100 Days CSS Challenge](https://100dayscss.com/)
