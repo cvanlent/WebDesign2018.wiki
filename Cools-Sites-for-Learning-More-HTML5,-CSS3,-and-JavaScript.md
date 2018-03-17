@@ -3,6 +3,7 @@
 HTML Symbols, Entities, and ASCII character codes
 
 ## Links for CSS
+1. [CSS Specificity and Star Wars](https://stuffandnonsense.co.uk/archives/css_specificity_wars.html)
 1. [100 Days CSS Challenge](https://100dayscss.com/)
 The code is in Sass, but if you click on the "view compiled" button you will see the CSS.
 2. [CSS Diner - Learn how to create selectors](https://flukeout.github.io/)
